@@ -1,1 +1,2 @@
 Commit 1: Project initialized successfully
+Commit 2: Added basic structure
