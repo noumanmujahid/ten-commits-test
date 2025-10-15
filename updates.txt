@@ -5,3 +5,4 @@ Commit 4: Updated configuration details
 Commit 5: Added documentation section
 Commit 6: Fixed small issues
 Commit 7: Enhanced clarity in project files
+Commit 8: Cleaned up redundant code
