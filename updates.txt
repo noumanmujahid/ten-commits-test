@@ -2,3 +2,4 @@ Commit 1: Project initialized successfully
 Commit 2: Added basic structure
 Commit 3: Improved project layout
 Commit 4: Updated configuration details
+Commit 5: Added documentation section
