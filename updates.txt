@@ -4,3 +4,4 @@ Commit 3: Improved project layout
 Commit 4: Updated configuration details
 Commit 5: Added documentation section
 Commit 6: Fixed small issues
+Commit 7: Enhanced clarity in project files
